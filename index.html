@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversario, Mi Amor ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="tu-video.mp4" type="video/mp4">
+    </video>
+
+    <audio id="song" loop>
+        <source src="quedate.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="intro-screen" class="intro-container">
+        <div class="intro-photo-frame">
+            <img src="foto-genesis0.jpeg" alt="Mi amor" class="intro-img">
+        </div>
+        <h2 class="intro-title">Para mi futura esposa...</h2>
+        <p class="intro-subtitle">Tengo algo que decirte hoy.</p>
+        <button class="start-btn" onclick="startExperience()">
+            VER MI CARTA 💌
+        </button>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <div class="card">
+            <div class="card-header">
+                <div class="photo-container-small">
+                    <img src="foto-genesis0.jpeg" alt="Génesis" class="main-photo">
+                </div>
+                <div class="header-text">
+                    <p class="top-date">1er Año Juntos</p>
+                    <h1>Génesis Jamileth</h1>
+                </div>
+            </div>
+            
+            <div class="message-box">
+                <p class="poem-text">
+                    "Feliz primer aniversario, mi amor.<br><br>
+                    Hoy celebramos un año de nosotros,<br>
+                    un año de esperar, de soñar,<br>
+                    de demostrar que la distancia no es más fuerte que lo que sentimos.<br><br>
+                    Aunque no pueda abrazarte hoy,<br>
+                    cada día confirmo que vales cada segundo de espera<br>
+                    y cada kilómetro que nos separa.<br><br>
+                    Porque lo nuestro no es solo amor…<br>
+                    <strong>es promesa, paciencia y destino.</strong><br><br>
+                    Y sé que cuando por fin llegue ese día<br>
+                    en el que pueda mirarte de cerca y tomarte de la mano,<br>
+                    todo habrá valido la pena.<br><br>
+                    Quédate…<br>
+                    porque contigo, incluso en la distancia,<br>
+                    el mundo sigue sintiéndose como hogar.<br><br>
+                    Te amo hoy, en la espera,<br>
+                    y te amaré aún más cuando al fin estemos juntos."
+                </p>
+            </div>
+
+            <div class="footer-controls">
+                <div class="music-indicator">
+                    <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                    <span>Nuestra Canción</span>
+                </div>
+                <p class="signature">Tu futuro esposo que te ama.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
